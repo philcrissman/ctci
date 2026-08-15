@@ -1,0 +1,6 @@
+Gemfile.lock
+.bundle/
+vendor/bundle/
+*.gem
+.ruby-version
+.DS_Store

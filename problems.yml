@@ -1,0 +1,655 @@
+# The rotation, as data.
+#
+# Everything that generates files reads this: `rake stub`, `rake retire`,
+# `rake plan`. Keys are problem numbers from CtCI 6th edition; 16.25 is split
+# into two keys because the point there is writing it twice.
+#
+# kind:    module (pure functions) or class (the problem is the object)
+# methods: the signature a stub opens with. Tests are written against these,
+#          so changing one after a test exists means changing both.
+
+"1.2":
+  loop: 1
+  chapter: 1
+  title: Check Permutation
+  file: p02_check_permutation
+  kind: module
+  name: CheckPermutation
+  statement: >-
+    Given two strings, decide if one is a permutation of the other.
+  methods:
+    - permutation?(a, b)
+
+"1.6":
+  loop: 1
+  chapter: 1
+  title: String Compression
+  file: p06_string_compression
+  kind: module
+  name: StringCompression
+  statement: >-
+    Compress a string using counts of repeated characters ("aabcccccaaa" ->
+    "a2b1c5a3"). If the compressed string is not smaller, return the original.
+  methods:
+    - compress(string)
+
+"1.7":
+  loop: 2
+  chapter: 1
+  title: Rotate Matrix
+  file: p07_rotate_matrix
+  kind: module
+  name: RotateMatrix
+  statement: >-
+    Rotate an NxN matrix 90 degrees, in place.
+  methods:
+    - rotate!(matrix)
+
+"1.8":
+  loop: 2
+  chapter: 1
+  title: Zero Matrix
+  file: p08_zero_matrix
+  kind: module
+  name: ZeroMatrix
+  statement: >-
+    If an element in an MxN matrix is 0, zero out its entire row and column.
+  methods:
+    - zero!(matrix)
+
+"2.1":
+  loop: 1
+  chapter: 2
+  title: Remove Dups
+  file: p01_remove_dups
+  kind: module
+  name: RemoveDups
+  statement: >-
+    Remove duplicate values from an unsorted linked list. Follow up: do it with
+    no temporary buffer.
+  methods:
+    - remove_dups!(list)
+    - remove_dups_no_buffer!(list)
+
+"2.4":
+  loop: 2
+  chapter: 2
+  title: Partition
+  file: p04_partition
+  kind: module
+  name: Partition
+  statement: >-
+    Partition a linked list around a value x so that nodes less than x come
+    before nodes greater than or equal to x. x itself need not land between.
+  methods:
+    - partition(head, x)
+
+"2.5":
+  loop: 2
+  chapter: 2
+  title: Sum Lists
+  file: p05_sum_lists
+  kind: module
+  name: SumLists
+  statement: >-
+    Two numbers as linked lists of digits, one node per digit. Sum them into a
+    new list. Once with digits reversed, once with them in forward order.
+  methods:
+    - sum_reverse(a, b)
+    - sum_forward(a, b)
+
+"2.8":
+  loop: 1
+  chapter: 2
+  title: Loop Detection
+  file: p08_loop_detection
+  kind: module
+  name: LoopDetection
+  statement: >-
+    Given a linked list that may contain a cycle, return the node at the start
+    of the cycle, or nil.
+  methods:
+    - loop_start(head)
+
+"3.2":
+  loop: 1
+  chapter: 3
+  title: Stack Min
+  file: p02_stack_min
+  kind: class
+  name: StackMin
+  statement: >-
+    A stack with push, pop and min, all in O(1).
+  methods:
+    - initialize
+    - push(value)
+    - pop
+    - peek
+    - min
+    - empty?
+
+"3.4":
+  loop: 1
+  chapter: 3
+  title: Queue via Stacks
+  file: p04_queue_via_stacks
+  kind: class
+  name: QueueViaStacks
+  statement: >-
+    Implement a queue using two stacks.
+  methods:
+    - initialize
+    - add(value)
+    - remove
+    - peek
+    - empty?
+    - size
+
+"3.5":
+  loop: 2
+  chapter: 3
+  title: Sort Stack
+  file: p05_sort_stack
+  kind: module
+  name: SortStack
+  statement: >-
+    Sort a stack so the smallest item is on top, using only one additional
+    stack. No copying into other data structures.
+  methods:
+    - sort(stack)
+
+"3.6":
+  loop: 2
+  chapter: 3
+  title: Animal Shelter
+  file: p06_animal_shelter
+  kind: class
+  name: AnimalShelter
+  statement: >-
+    A shelter operating strictly first in, first out, with dequeue_any,
+    dequeue_dog and dequeue_cat.
+  methods:
+    - initialize
+    - enqueue(animal)
+    - dequeue_any
+    - dequeue_dog
+    - dequeue_cat
+
+"4.2":
+  loop: 1
+  chapter: 4
+  title: Minimal Tree
+  file: p02_minimal_tree
+  kind: module
+  name: MinimalTree
+  statement: >-
+    Given a sorted array of unique integers, build a binary search tree of
+    minimal height.
+  methods:
+    - build(sorted)
+
+"4.3":
+  loop: 2
+  chapter: 4
+  title: List of Depths
+  file: p03_list_of_depths
+  kind: module
+  name: ListOfDepths
+  statement: >-
+    Given a binary tree, produce one linked list per depth.
+  methods:
+    - lists(root)
+
+"4.4":
+  loop: 1
+  chapter: 4
+  title: Check Balanced
+  file: p04_check_balanced
+  kind: module
+  name: CheckBalanced
+  statement: >-
+    A tree is balanced when the heights of the two subtrees of any node never
+    differ by more than one.
+  methods:
+    - balanced?(root)
+
+"4.5":
+  loop: 1
+  chapter: 4
+  title: Validate BST
+  file: p05_validate_bst
+  kind: module
+  name: ValidateBST
+  statement: >-
+    Decide whether a binary tree is a binary search tree.
+  methods:
+    - valid?(root)
+
+"4.7":
+  loop: 2
+  chapter: 4
+  title: Build Order
+  file: p07_build_order
+  kind: module
+  name: BuildOrder
+  statement: >-
+    Given projects and dependency pairs (second depends on first), find a build
+    order. Raise if none exists.
+  methods:
+    - order(projects, dependencies)
+
+"4.8":
+  loop: 2
+  chapter: 4
+  title: First Common Ancestor
+  file: p08_first_common_ancestor
+  kind: module
+  name: FirstCommonAncestor
+  statement: >-
+    Find the first common ancestor of two nodes in a binary tree. Not a BST,
+    and no parent pointers.
+  methods:
+    - find(root, a, b)
+
+"4.9":
+  loop: 3
+  chapter: 4
+  title: BST Sequences
+  file: p09_bst_sequences
+  kind: module
+  name: BSTSequences
+  statement: >-
+    A BST was built by inserting an array left to right. Return every array
+    that could have produced this tree.
+  methods:
+    - sequences(root)
+
+"4.12":
+  loop: 3
+  chapter: 4
+  title: Paths with Sum
+  file: p12_paths_with_sum
+  kind: module
+  name: PathsWithSum
+  statement: >-
+    Count the paths summing to a given value. Paths travel downwards only, but
+    need not start at the root or end at a leaf.
+  methods:
+    - count(root, target)
+
+"5.1":
+  loop: 1
+  chapter: 5
+  title: Insertion
+  file: p01_insertion
+  kind: module
+  name: Insertion
+  statement: >-
+    Insert M into N so that M starts at bit j and ends at bit i.
+  methods:
+    - insert(n, m, i, j)
+
+"5.3":
+  loop: 2
+  chapter: 5
+  title: Flip Bit to Win
+  file: p03_flip_bit_to_win
+  kind: module
+  name: FlipBitToWin
+  statement: >-
+    Flipping exactly one bit from 0 to 1, find the length of the longest run of
+    1s you can create in a 32-bit integer.
+  methods:
+    - longest_sequence(n)
+
+"5.6":
+  loop: 1
+  chapter: 5
+  title: Conversion
+  file: p06_conversion
+  kind: module
+  name: Conversion
+  statement: >-
+    How many bits must flip to turn integer A into integer B?
+  methods:
+    - bits_to_convert(a, b)
+
+"5.7":
+  loop: 2
+  chapter: 5
+  title: Pairwise Swap
+  file: p07_pairwise_swap
+  kind: module
+  name: PairwiseSwap
+  statement: >-
+    Swap odd and even bits of a 32-bit integer with as few instructions as
+    possible.
+  methods:
+    - swap(n)
+
+"8.1":
+  loop: 1
+  chapter: 8
+  title: Triple Step
+  file: p01_triple_step
+  kind: module
+  name: TripleStep
+  statement: >-
+    A child runs up n stairs hopping 1, 2 or 3 at a time. Count the possible
+    ways up.
+  methods:
+    - count_ways(n)
+
+"8.3":
+  loop: 1
+  chapter: 8
+  title: Magic Index
+  file: p03_magic_index
+  kind: module
+  name: MagicIndex
+  statement: >-
+    In a sorted array, find an index i where array[i] == i. Once assuming
+    distinct values, once allowing duplicates.
+  methods:
+    - find(array)
+    - find_with_duplicates(array)
+
+"8.4":
+  loop: 1
+  chapter: 8
+  title: Power Set
+  file: p04_power_set
+  kind: module
+  name: PowerSet
+  statement: >-
+    Return all subsets of a set.
+  methods:
+    - subsets(array)
+
+"8.7":
+  loop: 2
+  chapter: 8
+  title: Permutations without Dups
+  file: p07_permutations_no_dups
+  kind: module
+  name: PermutationsNoDups
+  statement: >-
+    All permutations of a string of unique characters.
+  methods:
+    - permutations(string)
+
+"8.9":
+  loop: 2
+  chapter: 8
+  title: Parens
+  file: p09_parens
+  kind: module
+  name: Parens
+  statement: >-
+    All valid combinations of n pairs of parentheses.
+  methods:
+    - combinations(n)
+
+"8.11":
+  loop: 2
+  chapter: 8
+  title: Coins
+  file: p11_coins
+  kind: module
+  name: Coins
+  statement: >-
+    Count the ways to make n cents from quarters, dimes, nickels and pennies.
+  methods:
+    - ways(cents, denominations = [25, 10, 5, 1])
+
+"8.13":
+  loop: 3
+  chapter: 8
+  title: Stack of Boxes
+  file: p13_stack_of_boxes
+  kind: module
+  name: StackOfBoxes
+  statement: >-
+    Stack boxes so each is strictly smaller than the one below in all three
+    dimensions. Return the tallest possible height.
+  methods:
+    - tallest(boxes)
+
+"8.14":
+  loop: 3
+  chapter: 8
+  title: Boolean Evaluation
+  file: p14_boolean_evaluation
+  kind: module
+  name: BooleanEvaluation
+  statement: >-
+    Count the ways to parenthesize a boolean expression so it evaluates to the
+    given result.
+  methods:
+    - count_eval(expression, result)
+
+"10.1":
+  loop: 1
+  chapter: 10
+  title: Sorted Merge
+  file: p01_sorted_merge
+  kind: module
+  name: SortedMerge
+  statement: >-
+    Merge sorted array b into sorted array a, in place. a has a_count real
+    elements and enough trailing space to hold b.
+  methods:
+    - merge!(a, b, a_count)
+
+"10.2":
+  loop: 2
+  chapter: 10
+  title: Group Anagrams
+  file: p02_group_anagrams
+  kind: module
+  name: GroupAnagrams
+  statement: >-
+    Sort an array of strings so anagrams are adjacent.
+  methods:
+    - sort!(strings)
+
+"10.3":
+  loop: 1
+  chapter: 10
+  title: Search in Rotated Array
+  file: p03_search_rotated
+  kind: module
+  name: SearchRotated
+  statement: >-
+    Find an element in a sorted array that has been rotated some number of
+    times. Return its index, or nil.
+  methods:
+    - search(array, target)
+
+"10.9":
+  loop: 2
+  chapter: 10
+  title: Sorted Matrix Search
+  file: p09_sorted_matrix_search
+  kind: module
+  name: SortedMatrixSearch
+  statement: >-
+    In a matrix with rows and columns each sorted ascending, find an element.
+    Return [row, col] or nil.
+  methods:
+    - find(matrix, target)
+
+"10.10":
+  loop: 3
+  chapter: 10
+  title: Rank from Stream
+  file: p10_rank_from_stream
+  kind: class
+  name: RankFromStream
+  statement: >-
+    Numbers arrive as a stream. Report how many values are less than or equal
+    to a given value, efficiently.
+  methods:
+    - initialize
+    - track(value)
+    - rank_of(value)
+
+"10.11":
+  loop: 2
+  chapter: 10
+  title: Peaks and Valleys
+  file: p11_peaks_and_valleys
+  kind: module
+  name: PeaksAndValleys
+  statement: >-
+    Reorder an array into alternating peaks and valleys.
+  methods:
+    - sort!(array)
+
+"16.16":
+  loop: 3
+  chapter: 16
+  title: Sub Sort
+  file: p16_sub_sort
+  kind: module
+  name: SubSort
+  statement: >-
+    Find the shortest range [m, n] such that sorting elements m through n
+    sorts the whole array. Return nil if it is already sorted.
+  methods:
+    - range(array)
+
+"16.17":
+  loop: 3
+  chapter: 16
+  title: Contiguous Sequence
+  file: p17_contiguous_sequence
+  kind: module
+  name: ContiguousSequence
+  statement: >-
+    The largest sum of any contiguous subsequence of an array of integers.
+  methods:
+    - max_sum(array)
+
+"16.25-hash":
+  loop: 3
+  chapter: 16
+  title: LRU Cache (ordered hash)
+  file: p25_lru_cache_hash
+  kind: class
+  name: LRUCacheHash
+  statement: >-
+    An LRU cache built on Ruby's insertion-ordered Hash. The short version, so
+    that the long version has something to be compared against.
+  methods:
+    - initialize(capacity)
+    - get(key)
+    - put(key, value)
+    - size
+
+"16.25-dll":
+  loop: 3
+  chapter: 16
+  title: LRU Cache (hash + doubly linked list)
+  file: p25_lru_cache_dll
+  kind: class
+  name: LRUCacheDLL
+  statement: >-
+    An LRU cache built the way the question is actually asking: a hash for
+    lookup and a doubly linked list for recency, both maintained by hand.
+  methods:
+    - initialize(capacity)
+    - get(key)
+    - put(key, value)
+    - size
+
+"16.26":
+  loop: 3
+  chapter: 16
+  title: Calculator
+  file: p26_calculator
+  kind: module
+  name: Calculator
+  statement: >-
+    Evaluate an arithmetic expression string of positive integers with +, -, *
+    and /, honouring precedence. No parentheses, and no eval.
+  methods:
+    - evaluate(expression)
+
+"17.7":
+  loop: 3
+  chapter: 17
+  title: Baby Names
+  file: p07_baby_names
+  kind: module
+  name: BabyNames
+  statement: >-
+    Given name frequencies and pairs of names known to be the same, produce the
+    true frequency of each distinct name.
+  methods:
+    - true_frequencies(frequencies, synonyms)
+
+"17.12":
+  loop: 3
+  chapter: 17
+  title: BiNode
+  file: p12_binode
+  kind: module
+  name: BiNode
+  statement: >-
+    Convert a binary search tree into a sorted doubly linked list in place,
+    reusing the node objects. Return the head.
+  methods:
+    - convert(root)
+
+"17.14":
+  loop: 3
+  chapter: 17
+  title: Smallest K
+  file: p14_smallest_k
+  kind: module
+  name: SmallestK
+  statement: >-
+    Find the smallest k numbers in an array.
+  methods:
+    - smallest(array, k)
+
+"17.20":
+  loop: 3
+  chapter: 17
+  title: Continuous Median
+  file: p20_continuous_median
+  kind: class
+  name: ContinuousMedian
+  statement: >-
+    Numbers arrive as a stream. Report the median at any point.
+  methods:
+    - initialize
+    - add(value)
+    - median
+
+"17.21":
+  loop: 3
+  chapter: 17
+  title: Volume of Histogram
+  file: p21_volume_of_histogram
+  kind: module
+  name: VolumeOfHistogram
+  statement: >-
+    Given bar heights, compute how much water the histogram holds.
+  methods:
+    - volume(heights)
+
+"17.26":
+  loop: 3
+  chapter: 17
+  title: Sparse Similarity
+  file: p26_sparse_similarity
+  kind: module
+  name: SparseSimilarity
+  statement: >-
+    Documents are sets of distinct ints. Similarity is intersection over union.
+    Print the similarity of every pair with nonzero similarity, without
+    comparing every pair.
+  methods:
+    - similarities(documents)
